@@ -1,0 +1,4 @@
+interface:
+  display_name: "edit recap"
+  short_description: "Dựng recap theo nhạc với chia ô và khung hình lồng"
+  default_prompt: "Dùng $edit-recap để dựng video tổng kết từ các clip tôi gửi, canh điểm cắt và khung lồng theo nhạc."
